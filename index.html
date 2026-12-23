@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090711">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="PHANTOM">
+<link rel="manifest" href="manifest.webmanifest">
+<title>PHANTOM Installer</title>
+<style>
+:root{color-scheme:dark;--bg:#090711;--panel:#171020;--purple:#9b5cff;--muted:#aaa1b8}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 5%,#382052 0,#120d1c 38%,var(--bg) 75%);color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}
+main{width:min(100%,440px);margin:auto;padding:22px 19px 100px}
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:25px}
+.brand{font-size:22px;font-weight:900;letter-spacing:3px}.brand span{color:#b77aff}
+.pill{border:1px solid #68438b;border-radius:20px;padding:7px 11px;color:#d8baff;font-size:11px}
+.hero{text-align:center;padding:12px 0 23px}
+.orb{width:132px;height:132px;border-radius:50%;margin:0 auto 17px;border:1px solid #b47aff;display:grid;place-items:center;background:radial-gradient(circle,#62338a 0,#251332 48%,#100b18 72%);box-shadow:0 0 24px #a44dff66,inset 0 0 25px #a44dff55}
+.ghost{font-size:54px;filter:drop-shadow(0 0 10px #c18aff)}
+h1{font-size:27px;letter-spacing:4px;margin:0 0 7px}.sub{color:var(--muted);font-size:13px}
+.card{background:linear-gradient(145deg,#1b1427,#100d18);border:1px solid #382747;border-radius:19px;padding:19px;margin:14px 0;box-shadow:0 12px 30px #0004}
+.cardhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+h2{font-size:15px;letter-spacing:1.5px;margin:0}.tag{font-size:10px;color:#cda8ff;background:#39204f;padding:5px 8px;border-radius:12px}
+p{font-size:12px;line-height:1.55;color:var(--muted);margin:8px 0 15px}
+button,.filelabel{width:100%;border:0;border-radius:13px;padding:14px 12px;font-weight:750;font-size:13px;color:white;background:linear-gradient(100deg,#7436b6,#a45dff);display:block;text-align:center;cursor:pointer}
+.secondary{background:#21172d;border:1px solid #624080}
+input[type=file]{display:none}.note{font-size:10px;color:#82798e;text-align:center;margin-top:10px}
+.row{display:flex;gap:10px}.row>*{flex:1}
+nav{position:fixed;bottom:0;left:0;right:0;background:#100c18ee;border-top:1px solid #382747;backdrop-filter:blur(16px);display:flex;justify-content:center;padding:10px 8px calc(10px + env(safe-area-inset-bottom))}
+nav button{max-width:145px;background:transparent;color:#d5b4ff;font-size:11px;padding:9px 5px}
+#picked{font-size:11px;color:#d7baff;overflow-wrap:anywhere;margin-top:10px}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand">PHANTOM<span>.</span></div><div class="pill">iOS INSTALLER</div></header>
+<section class="hero"><div class="orb"><div class="ghost">👻</div></div><h1>PHANTOM</h1><div class="sub">Registra tu dispositivo para continuar</div></section>
+<section class="card">
+ <div class="cardhead"><h2>PHANTOM UDID</h2><span class="tag">PASO 1</span></div>
+ <p>Instala el perfil de registro para identificar tu iPhone. El UDID identifica el dispositivo; no es un certificado de firma.</p>
+ <button onclick="alert('Aquí conectaremos el enlace real al perfil .mobileconfig cuando esté preparado.')">Instalar perfil PHANTOM UDID</button>
+ <div class="note">Después de instalar el perfil, vuelve a esta página.</div>
+</section>
+<section class="card">
+ <div class="cardhead"><h2>¿YA REGISTRASTE TU IPHONE?</h2><span class="tag">CONTINUAR</span></div>
+ <p>La tienda y las herramientas IPA aparecerán cuando conectemos una verificación de registro real. Este botón es solo una vista de demostración.</p>
+ <button class="secondary" onclick="alert('La verificación real del UDID y la licencia aún no está conectada.')">Continuar</button>
+</section>
+</main>
+<nav><button>↑<br>PHANTOM</button><button onclick="window.scrollTo({top:0,behavior:'smooth'})">⌂<br>Inicio</button></nav>
+</body></html>

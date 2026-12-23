@@ -1,0 +1,9 @@
+{
+  "name": "PHANTOM Installer",
+  "short_name": "PHANTOM",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090711",
+  "theme_color": "#090711",
+  "description": "Registro de dispositivo y portal PHANTOM Installer"
+}
